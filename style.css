@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#gameContainer {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    text-align: center;
+    max-width: 700px;
+    width: 90%;
+}
+
+.screen {
+    display: block;
+}
+
+.screen.hidden {
+    display: none;
+}
+
+h1 {
+    color: #4a5568;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #4a5568;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #718096;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin: 10px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#gameInfo {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+#gameInfo > div {
+    background: #f7fafc;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 5px;
+    font-weight: bold;
+    color: #4a5568;
+}
+
+#targetWord {
+    color: #667eea;
+    font-size: 1.3rem;
+}
+
+#collected {
+    color: #48bb78;
+    font-size: 1.3rem;
+}
+
+#scoreValue, #finalScore {
+    color: #ed8936;
+    font-size: 1.3rem;
+}
+
+#gameCanvas {
+    border: 3px solid #4a5568;
+    border-radius: 10px;
+    background: #f7fafc;
+    margin: 20px 0;
+    max-width: 100%;
+}
+
+#controls {
+    color: #718096;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    #gameContainer {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    #gameCanvas {
+        width: 100%;
+        height: auto;
+    }
+    
+    #gameInfo {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #gameInfo > div {
+        margin: 5px 0;
+        width: 100%;
+        max-width: 200px;
+    }
+}
+

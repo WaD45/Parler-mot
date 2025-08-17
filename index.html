@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Serpent du Parler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="startScreen" class="screen">
+            <h1>Le Serpent du Parler</h1>
+            <p>Collecte les lettres dans l'ordre pour former le mot !</p>
+            <button id="startBtn">Commencer</button>
+        </div>
+        
+        <div id="gameScreen" class="screen hidden">
+            <div id="gameInfo">
+                <div id="wordDisplay">
+                    <span>Mot: </span>
+                    <span id="targetWord"></span>
+                </div>
+                <div id="collectedLetters">
+                    <span>Collecté: </span>
+                    <span id="collected"></span>
+                </div>
+                <div id="score">Score: <span id="scoreValue">0</span></div>
+            </div>
+            <canvas id="gameCanvas" width="600" height="400"></canvas>
+            <div id="controls">
+                <p>Utilise les flèches pour déplacer le serpent</p>
+            </div>
+        </div>
+        
+        <div id="gameOverScreen" class="screen hidden">
+            <h2 id="gameOverTitle">Jeu terminé !</h2>
+            <p id="gameOverMessage"></p>
+            <p>Score final: <span id="finalScore">0</span></p>
+            <button id="restartBtn">Rejouer</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
